@@ -2,6 +2,8 @@
 
 Plays sounds on a chosen audio device from a hotkey or an avatar action in VRChat.
 
+![The main window, with example sounds, hotkeys and VRChat triggers](docs/main.png)
+
 ## Requirements
 - 64-bit Windows 10 or 11 (N editions also need Microsoft's Media Feature Pack).
 - VRChat running on the same PC, on desktop or in PC VR. Standalone Quest is not supported.
@@ -34,6 +36,8 @@ No sounds are included; drag your own audio files into the window.
 - For 2 seconds after an avatar loads, triggers are ignored so saved toggles don't all play.
 - VRChat finds the app by itself (OSCQuery), so it runs alongside face tracking. Options has a fixed port 9001 fallback.
 
+<img src="docs/edit.png" width="450" alt="The Edit window, with the hotkey and avatar action settings of one sound">
+
 ## Groups
 One entry can hold several sounds that share a trigger or hotkey; each trigger plays one of them.
 
@@ -43,6 +47,8 @@ One entry can hold several sounds that share a trigger or hotkey; each trigger p
 
 ## Right-click menu
 Right-clicking the list offers the same commands as the buttons at the bottom, plus *Duplicate*, *Copy to profile* and *Remove all VRChat triggers* (asks first; hotkeys are kept).
+
+<img src="docs/menu.png" alt="The right-click menu of the sound list">
 
 ## Duplicating
 Right-click sounds and choose *Duplicate*, or press Ctrl+D. The copy keeps everything except the hotkey, since a key can only belong to one entry. Until you change its trigger, both play together.
@@ -65,6 +71,8 @@ A profile is a full set of sounds, hotkeys and triggers. The first one, Default,
 
 ## Binding while in VR
 Press **Bind in VR...**, tick the sounds, press Start and put the headset on. A voice says when to move normally, then names each sound; do its action twice. It saves each one and plays the sound so you can check.
+
+<img src="docs/bind.png" width="450" alt="The Bind in VR window, with two sounds ticked">
 
 - To set up or change just some sounds, select them in the main list first, or right-click them and choose *Bind in VR*. Only those are ticked. With nothing selected, every sound without a trigger is.
 - *New trigger* sets whether the new trigger is added or replaces an old one. A sound with exactly one trigger has it replaced unless you choose otherwise.
