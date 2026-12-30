@@ -1,0 +1,6 @@
+# Only the source and docs are tracked; settings, logs, sounds and builds stay local.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/src/
