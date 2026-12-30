@@ -91,6 +91,8 @@ Press **Bind in VR...**, tick the sounds, press Start and put the headset on. A 
 - `settings.xml` and `VRCSoundboard.log` are next to the exe. Sounds are played from where they are, so don't move the files.
 
 ## Building
-Exit the app, then run `src\build.ps1` in PowerShell. It uses the C# compiler that comes with Windows, so nothing else has to be installed.
+Run `src\build.ps1` in PowerShell. It uses the C# compiler that comes with Windows, so nothing else has to be installed. The finished `VRCSoundboard.exe` appears in the main folder.
+
+When rebuilding, exit the soundboard first if it's running (right-click its tray icon), because Windows can't replace a program that's open.
 
 Not affiliated with VRChat or VB-Audio.
